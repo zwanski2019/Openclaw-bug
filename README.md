@@ -5,7 +5,6 @@
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](requirements.txt)
 [![FastAPI + Streamlit](https://img.shields.io/badge/FastAPI_%2B_Streamlit-UI-FF4B4B.svg)](openclaw)
 [![Docker](https://img.shields.io/badge/docker-compose-2496ED.svg)](docker-compose.yml)
-[![CI](https://github.com/zwanski2019/Openclaw-bug/actions/workflows/ci.yml/badge.svg)](https://github.com/zwanski2019/Openclaw-bug/actions/workflows/ci.yml)
 [![Last commit](https://img.shields.io/github/last-commit/zwanski2019/Openclaw-bug)](https://github.com/zwanski2019/Openclaw-bug/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/zwanski2019/Openclaw-bug?style=social)](https://github.com/zwanski2019/Openclaw-bug/stargazers)
 

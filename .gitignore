@@ -1,0 +1,11 @@
+# secrets and local state
+.env
+data/
+build.log
+
+# dependencies and build output
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
